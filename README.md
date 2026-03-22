@@ -39,6 +39,7 @@ ansible-docker-lab/
 ├── playbook.yml
 └── site/
     └── index.html
+└── img/
 ```
 
 ---
