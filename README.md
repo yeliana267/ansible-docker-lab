@@ -113,17 +113,17 @@ curl http://localhost:8082
 
 ### Contenedores en ejecucion
 
-![Contenedores](contenedores.png)
+![Contenedores](/img/contenedores.png)
 
 ### Ejecucion del playbook
 
-![Playbook](playbook.png)
+![Playbook](/img/playbook.png)
 
-![Playbook](playbook2.png)
+![Playbook](/img/playbook2.png)
 
 ### Resultado en navegador
 
-![Web](web.png)
+![Web](/img/web.png)
 
 ---
 
